@@ -1,0 +1,57 @@
+# ----------------------------------------------------------------------
+# 1. TERRAFORM IGNORES (Crucial for State and Configuration)
+# ----------------------------------------------------------------------
+# Terraform-generated files and directories
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+.terraformrc
+terraform.rc
+
+# Terraform lock file (if you move it to infra/.terraform.lock.hcl, adjust the path)
+.terraform.lock.hcl
+# The critical state file that should only be managed by a remote backend
+# We ignore it regardless, for safety:
+terraform.tfstate
+
+# ----------------------------------------------------------------------
+# 2. BUILD ARTIFACTS AND LOGS
+# ----------------------------------------------------------------------
+# The zip file generated from your source code
+source.zip
+
+# If you create any dedicated build/artifact folders
+# .build/
+# .artifacts/
+
+# Logs
+*.log
+*.err
+*.out
+
+# ----------------------------------------------------------------------
+# 3. PYTHON/API IGNORES (for files usually found in the src/api folder)
+# ----------------------------------------------------------------------
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Distribution/packaging
+.venv/
+env/
+venv/
+pip-log.txt
+pip-delete-this-arg.txt
+
+# Editors/IDE files (e.g., VS Code)
+.vscode/
+
+# ----------------------------------------------------------------------
+# 4. GCS/GCP-SPECIFIC IGNORES (e.g., if you download or cache data)
+# ----------------------------------------------------------------------
+# Example: Ignore local data/cache folders
+# data/
+# cache/

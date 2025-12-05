@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>Tanti Ouattara</h1>
+        <p class="tagline">Data Enthusiast | Scientist</p>
+        <br>
+        <span style="font-weight: bold;">Visitors: <span id="visitor-count">Loading...</span></span>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2>Contact</h2>
+            <ul class="contact-list">
+                <li>Email: <a href="mailto:tantiboro@gmail.com">tantiboro@gmail.com</a></li>
+                <li>Phone: (240) 608-2684</li>
+                <li>LinkedIn: <a href="https://linkedin.com/in/yourprofile">https://www.linkedin.com/in/tanti-ouattara/</a></li>
+                <li>GitHub: <a href="https://github.com/tantiboro">https://github.com/tantiboro</a></li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Summary</h2>
+            <p>A detail-oriented and motivated professional with a strong interest in cloud technologies and machine. Currently studying for Google Cloud Machine learning Certification. I am also building a full-stack web application on Google Cloud, demonstrating skills in GCP, Python, HTML, CSS, and CI/CD practices.</p>
+        </section>
+
+        <section class="section">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Cloud: Google Cloud Platform (GCP), Cloud Digital Leader, Associate Engineer</li>
+                <li>Cloud: Amazon Web Services (AWS), Cloud Practitioner</li>
+                <li>Languages: Python, R, HTML, CSS</li>
+                <li>Tools: Terraform, Git, GitHub, Cloud Build</li>
+                <li>Other: Infrastructure as Code (IaC), CI/CD, APIs, Databases (Firestore)</li>
+            </ul>
+        </section>
+
+        <section class="sectiongcloudtouch">
+            <h2>Experience</h2 >
+            <div class="job">
+                <h3>Cloud Resume Challenge</h3>
+                <p class="job-details">Project-Based Learning | Jan 2023 - Present</p>
+                <ul>
+                    <li>Designed, built, and deployed a personal resume website as a static site on Google Cloud Storage.</li>
+                    <li>Developed a visitor counter using a Python-based Google Cloud Function and Firestore.</li>
+                    <li>Automated the deployment pipeline with Terraform and Cloud Build for continuous integration and delivery (CI/CD).</li>
+                    <li>Secured the website with HTTPS using a Cloud Load Balancer and custom domain.</li>
+                </ul>
+            </div>
+            </section>
+
+        <section class="section">
+            <h2>Education</h2>
+            <div class="education-entry">
+                <h3>Howard Universty</h3>
+                <p>PhD Materials Science | 2006</p>
+            </div>
+        </section>
+        
+        <p class="counter">Visitor Count: <span id="visitor-count">Loading ...</span></p>
+
+    </main>
+    
+    <!-- <script>
+  // Replace this URL with the trigger URL of your deployed Cloud Function
+const functionApiUrl = 'your url here';
+
+fetch(functionApiUrl)
+    .then(response => response.text()) // Get the response as plain text
+    .then(count => {
+      // Find the placeholder element by its ID
+    const countElement = document.getElementById('visitor-count');
+      // Update its text with the fetched count
+    countElement.textContent = count;
+    })
+    .catch(error => {
+    console.error('Error fetching visitor count:', error);
+      // Optionally, display an error message on the page
+    document.getElementById('visitor-count').textContent = 'Error';
+    });
+</script> -->
+</body>
+
+</html>
